@@ -16,14 +16,14 @@ Aspiring Cybersecurity & AI Engineer
 
 🛠️ ##Technologies & Interests
 
-  Currently Exploring
+💻Currently Exploring
 
 - Python
 - Linux
 - Git & GitHub
 - Computer Networking
 
-  Areas of Interest
+🧑🏻‍💻Areas of Interest
 
 - Cybersecurity
 - Ethical Hacking
