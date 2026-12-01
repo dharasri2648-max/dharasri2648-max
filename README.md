@@ -1,16 +1,33 @@
-## Hi there 👋
+#Hi, I'm Dhara! 👋
 
-<!--
-**dharasri2648-max/dharasri2648-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+Aspiring Cybersecurity & AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+👩‍💻 ##About Me
+
+- 🔐 Passionate about Cybersecurity and Ethical Hacking.
+- 🐍 Learning Python and Prompt Engineering 
+- 🐧 Exploring Linux and Computer Networks.
+- 💡 Interested in building practical technology projects.
+- 🌱 Always learning and improving my technical skills.
+
+🛠️ ##Technologies & Interests
+
+- Languages: C, Python
+- Operating Systems: Linux
+- Areas of Interest: Cybersecurity, Generative AI
+- Tools: Git, GitHub, Ollama
+
+🎯 ##My Goals
+
+To strengthen my technical foundations, develop real-world projects, and grow into a skilled technology professional.
+
+---
+
+🌟 ##My Philosophy
+"Be a girl who has money in pocket, Knowledge in mind, Kindness in heart, Confidence on face, Responsibility in soul"
+
+Thanks for visiting my profile! 🚀
