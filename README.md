@@ -36,6 +36,7 @@ To strengthen my technical foundations, develop real-world projects, and grow in
 ---
 
 🌟 ##My Philosophy
+
 "Be a girl who has money in pocket, Knowledge in mind, Kindness in heart, Confidence on face, Responsibility in soul"
 
 Thanks for visiting my profile! 🚀
