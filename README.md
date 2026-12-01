@@ -16,10 +16,18 @@ Aspiring Cybersecurity & AI Engineer
 
 🛠️ ##Technologies & Interests
 
-- Languages: C, Python
-- Operating Systems: Linux
-- Areas of Interest: Cybersecurity, Generative AI
-- Tools: Git, GitHub, Ollama
+  Currently Exploring
+
+- Python
+- Linux
+- Git & GitHub
+- Computer Networking
+
+  Areas of Interest
+
+- Cybersecurity
+- Ethical Hacking
+- Generative AI
 
 🎯 ##My Goals
 
