@@ -1,4 +1,4 @@
-#Hi, I'm Dhara! 👋
+Hi, I'm Dhara! 👋
 
 🎓 B.Tech Information Technology Student
 
